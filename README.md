@@ -8,7 +8,7 @@ For my PhD at National Taiwan Normal University, I study how to identify individ
 
 ## Research and software
 
-**[NUYL Sushi](https://github.com/lemonlab-ai/nuyl-sushi)**<br>
+**[NUYL Sushi](https://github.com/MengChiang/nuyl-sushi)**<br>
 In a short clip of a chef slicing fish, the action is easy to name. In a full recording, I also need to find the frames where the cut starts and ends. My code converts the annotations and evaluates how well models do both jobs.
 
 **[Network Traffic Guard](https://github.com/MengChiang/NetworkTrafficGuard)**<br>

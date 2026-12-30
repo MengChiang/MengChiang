@@ -8,7 +8,7 @@
 
 ## 研究與作品
 
-**[NUYL Sushi](https://github.com/lemonlab-ai/nuyl-sushi)**<br>
+**[NUYL Sushi](https://github.com/MengChiang/nuyl-sushi)**<br>
 把一小段切魚的畫面剪出來，光看片段就知道師傅在做什麼。換成一整段沒剪過的影片，還得找出師傅何時下刀、何時收刀。我把標註轉換和模型評估的程式整理在 GitHub 上。
 
 **[Network Traffic Guard](https://github.com/MengChiang/NetworkTrafficGuard)**<br>

@@ -8,7 +8,7 @@
 
 ## 研究と開発
 
-**[NUYL Sushi](https://github.com/lemonlab-ai/nuyl-sushi)**<br>
+**[NUYL Sushi](https://github.com/MengChiang/nuyl-sushi)**<br>
 魚を切っている数秒間の映像なら、何をしているかを答えれば済みます。ところが、調理の様子を通して撮った映像では、包丁を入れてから切り終わるまでの区間も探す必要があります。動作のラベルを変換するコードや、モデルの評価に使うスクリプトを公開しています。
 
 **[Network Traffic Guard](https://github.com/MengChiang/NetworkTrafficGuard)**<br>
